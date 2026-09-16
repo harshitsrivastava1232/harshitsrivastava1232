@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot (155)" src="https://github.com/user-attachments/assets/6c1a94d8-be06-4fd9-bdd5-8e89ed78cf37" /># 👋 Hi, I'm Harshit Srivastava
+# 👋 Hi, I'm Harshit Srivastava
 
 ### B.Tech Computer Science Engineering | Full-Stack Developer | AI Enthusiast
 
